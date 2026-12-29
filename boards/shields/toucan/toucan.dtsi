@@ -151,7 +151,9 @@
             input-processors = <
                 &zip_xy_to_scroll_mapper
                 &zip_scroll_scaler 1 20
-                &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
+                // Inverting Y scroll as in macOS. By default INPUT_TRANSFORM_X_INVERT was applied
+                &zip_scroll_transform INPUT_TRANSFORM_Y_INVERT
+                // &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
             >;
         };
     };
